@@ -4,7 +4,7 @@ Caută automat produse second hand (OLX, Publi24, Okazii, Vinted, eMAG resigilat
 
 ## Descarcă
 
-👉 **[alerte-preturi.apk](https://github.com/tommygun39/alerte-preturi-apk/raw/main/alerte-preturi.apk)** (versiunea 1.0.8)
+👉 **[alerte-preturi.apk](https://github.com/tommygun39/alerte-preturi-apk/raw/main/alerte-preturi.apk)** (versiunea 1.0.9)
 
 1. Deschide linkul de pe telefon și descarcă fișierul.
 2. Apasă pe fișier. Dacă Android întreabă, permite instalarea din această sursă.
